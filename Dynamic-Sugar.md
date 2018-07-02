@@ -5,7 +5,7 @@ We'll be using them to implement sugar around a custom JSON type and as a wrappe
 ⚠️ **As this workshop depends on the `@dynamicCallable` feature, which is not part of Swift 4.2, please make sure to:**
 
 * Download and install [Xcode 10 beta 2](https://developer.apple.com/download/).
-* Download and copy this [toolchain](https://ci.swift.org/job/swift-PR-toolchain-osx/40//artifact/branch-master/swift-PR-16980-40-osx.tar.gz) to the `/Library/Developer/Toolchains/` folder.
+* Download and copy this [toolchain](https://ci.swift.org/job/swift-PR-toolchain-osx/43//artifact/branch-master/swift-PR-16980-43-osx.tar.gz) to the `/Library/Developer/Toolchains/` folder.
 * Select the toolchain in Xcode 10 under `Preferences > Components > Toolchains`.
 
 ![Xcode Toolchains](Xcode-Toolchains.png)
